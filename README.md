@@ -7,9 +7,15 @@
 <h3 align="center">Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,fastapi,ts,js,nodejs&theme=dark&perline=6" alt="Python, PostgreSQL, FastAPI, TypeScript, JavaScript, Node.js" />
+  <sub><b>MAIN STACK</b></sub><br><br>
+  <img src="assets/main-stack.svg" alt="Python, SQL Server, Databricks, PySpark, Power BI" />
+</p>
+
+<p align="center">
+  <sub><b>ALSO WORK WITH</b></sub><br><br>
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,nextjs&theme=dark&perline=5" alt="TypeScript, JavaScript, Node.js, React, Next.js" />
   <br>
-  <img src="https://skillicons.dev/icons?i=prisma,react,nextjs,tailwind,git&theme=dark&perline=5" alt="Prisma, React, Next.js, Tailwind CSS, Git" />
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,fastapi,tailwind,git&theme=dark&perline=5" alt="PostgreSQL, Prisma, FastAPI, Tailwind CSS, Git" />
 </p>
 
 <br>
