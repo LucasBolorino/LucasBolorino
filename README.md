@@ -4,37 +4,6 @@
 
 <br>
 
-<h3 align="center">What I build</h3>
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <b>Data analysis &amp; SQL</b><br>
-      <sub>Querying, cleaning and modeling business data in PostgreSQL and Python.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Dashboards &amp; reporting</b><br>
-      <sub>KPI dashboards and reports that turn operational data into decisions.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>AI tools &amp; automation</b><br>
-      <sub>LLM-based agents for Q&amp;A and document triage, plus automation for repetitive workflows.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Data tooling</b><br>
-      <sub>Spreadsheet and SQL utilities for importing, matching and exporting data.</sub>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <sub>On the side: custom web systems for small businesses (inventory, scheduling, CRM).<br>Most of this work is private, so it doesn't show up in my public repositories.</sub>
-</p>
-
-<br>
-
 <h3 align="center">Stack</h3>
 
 <p align="center">
