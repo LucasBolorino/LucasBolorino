@@ -4,17 +4,6 @@
 
 <br>
 
-<h3 align="center">About</h3>
-
-<p align="center">
-  Data Analyst and AI enthusiast.<br>
-  I turn raw business data into answers with SQL, Python and dashboards.<br>
-  I build AI-powered tools that automate repetitive, data-heavy work.<br>
-  Background in Systems Analysis and Development.
-</p>
-
-<br>
-
 <h3 align="center">What I build</h3>
 
 <table align="center">
