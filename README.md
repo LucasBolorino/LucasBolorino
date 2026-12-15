@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Lucas+Bolorino.;Data+Analyst+%26+AI+enthusiast.;SQL+%C2%B7+Python+%C2%B7+dashboards+%C2%B7+AI+tools." alt="Hi, I'm Lucas Bolorino. Data Analyst and AI enthusiast." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Lucas+Bolorino.;Data+Analyst+%26+AI+enthusiast.;SQL+%C2%B7+Python+%C2%B7+Dashboards+%C2%B7+AI+tools." alt="Hi, I'm Lucas Bolorino. Data Analyst and AI enthusiast." />
 </p>
 
 <br>
