@@ -8,7 +8,7 @@
 
 <p align="center">
   <sub><b>MAIN STACK</b></sub><br><br>
-  <img src="assets/stack-main.svg" alt="Python, SQL Server, Databricks, PySpark, Power BI, Claude, Git" />
+  <img src="assets/stack-main-v2.svg" alt="Python, SQL Server, Databricks, PySpark, Power BI, Claude, Git" />
 </p>
 
 <p align="center">
