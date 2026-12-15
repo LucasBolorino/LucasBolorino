@@ -8,14 +8,14 @@
 
 <p align="center">
   <sub><b>MAIN STACK</b></sub><br><br>
-  <img src="assets/main-stack.svg" alt="Python, SQL Server, Databricks, PySpark, Power BI" />
+  <img src="assets/main-stack.svg" alt="Python, SQL Server, Databricks, PySpark, Power BI, Claude, Git" />
 </p>
 
 <p align="center">
   <sub><b>ALSO WORK WITH</b></sub><br><br>
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,nextjs&theme=dark&perline=5" alt="TypeScript, JavaScript, Node.js, React, Next.js" />
   <br>
-  <img src="https://skillicons.dev/icons?i=postgres,prisma,fastapi,tailwind,git&theme=dark&perline=5" alt="PostgreSQL, Prisma, FastAPI, Tailwind CSS, Git" />
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,fastapi,tailwind&theme=dark&perline=4" alt="PostgreSQL, Prisma, FastAPI, Tailwind CSS" />
 </p>
 
 <br>
