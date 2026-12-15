@@ -13,9 +13,9 @@
 
 <p align="center">
   <sub><b>ALSO WORK WITH</b></sub><br><br>
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,nextjs&theme=dark&perline=5" alt="TypeScript, JavaScript, Node.js, React, Next.js" />
+  <img src="assets/stack-other1.svg" alt="TypeScript, JavaScript, Node.js, React, Next.js" />
   <br>
-  <img src="https://skillicons.dev/icons?i=postgres,prisma,fastapi,tailwind&theme=dark&perline=4" alt="PostgreSQL, Prisma, FastAPI, Tailwind CSS" />
+  <img src="assets/stack-other2.svg" alt="PostgreSQL, Prisma, FastAPI, Tailwind CSS" />
 </p>
 
 <br>
